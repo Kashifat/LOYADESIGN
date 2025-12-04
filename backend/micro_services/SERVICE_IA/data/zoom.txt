@@ -1,0 +1,45 @@
+LoyaDesign – Processus de prise de rendez-vous et visioconférence
+
+La prise de rendez-vous chez LoyaDesign se déroule en plusieurs étapes, généralement gérées via l’application ou le site web :
+
+1. Demande de rendez-vous par le client
+- Le client se connecte à son compte LoyaDesign.
+- Il choisit le type de rendez-vous souhaité (standard, premium ou VIP).
+- Il propose un créneau (date et plage horaire).
+- Il précise le type de canal : visioconférence (Zoom ou autre), téléphone, ou présentiel (si disponible).
+
+2. Validation et création du rendez-vous
+- Le système vérifie la disponibilité du conseiller.
+- Une fois le créneau confirmé, un rendez-vous est créé dans le système.
+- Pour les rendez-vous en visioconférence (la majorité), une réunion Zoom (ou une autre plateforme de visio) est générée automatiquement via l’API de visioconférence.
+- Le lien de la réunion (URL de connexion) est associé au rendez-vous dans la base de données.
+
+3. Notifications par email
+- Le client reçoit un email de confirmation contenant :
+  - la date et l’heure du rendez-vous,
+  - le type de rendez-vous (standard, premium, VIP),
+  - le lien Zoom (ou autre plateforme de visio),
+  - et, si nécessaire, un rappel sur les conditions tarifaires (par exemple, pour les rendez-vous premium à partir de 150 $).
+- Le conseiller reçoit également un email avec les informations du client (nom, projet résumée, type de rendez-vous, lien de connexion).
+
+4. Déroulement du rendez-vous
+- À l’heure prévue, le client et le conseiller se connectent via le lien de visioconférence.
+- Le conseiller suit le cadre du type de rendez-vous :
+  - Standard : découverte rapide du projet (maximum 30 minutes).
+  - Premium : travail approfondi sur le projet (45–60 minutes).
+  - VIP : accompagnement avancé, pouvant être réparti sur plusieurs sessions.
+
+5. Trace et suivi
+- À la fin du rendez-vous, un compte-rendu ou un PDF récapitulatif peut être généré.
+- Ce document peut inclure :
+  - un résumé des besoins,
+  - les premières pistes déco,
+  - une liste de matériaux ou de produits à considérer,
+  - les étapes suivantes (devis, commandes, rendez-vous supplémentaires).
+- Ces informations serviront de référence pour la facturation finale, en intégrant si besoin le montant des rendez-vous premium et VIP.
+
+L’assistante virtuelle peut :
+- Expliquer au client comment se déroule un rendez-vous.
+- Rappeler que le lien Zoom est envoyé par email.
+- Rappeler les durées standard et le passage en premium si le temps est dépassé.
+- Orienter le client vers un rendez-vous adapté à la complexité de son projet.

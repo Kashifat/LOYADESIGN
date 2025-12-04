@@ -1,0 +1,1 @@
+uvicorn api_openai:app --port 5010 --reload

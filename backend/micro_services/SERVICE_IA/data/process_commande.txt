@@ -1,0 +1,42 @@
+LoyaDesign – Tarification et facturation (résumé)
+
+Les tarifs LoyaDesign dépendent :
+- du type de rendez-vous (standard, premium, VIP),
+- des services inclus (conseil, plans, suivis),
+- des produits et matériaux commandés via la plateforme.
+
+1. Rendez-vous standard
+- Rôle : découverte du projet, première discussion.
+- Durée : maximum 30 minutes.
+- Facturation : peut être inclus dans certaines offres ou présenté comme un service à faible coût. 
+  Le rendez-vous standard ne déclenche pas automatiquement de frais élevés.
+
+2. Rendez-vous premium
+- Rôle : approfondir le projet et fournir des recommandations concrètes (matériaux, agencements, style).
+- Durée : entre 30 et 60 minutes.
+- Tarif : à partir de 150 $ pour un rendez-vous premium.
+- Intégration à la facture :
+  - Le montant du rendez-vous premium (par exemple 150 $) est ajouté à la facture finale,
+  - en plus des matériaux, produits et éventuels services complémentaires.
+
+3. Rendez-vous VIP
+- Rôle : accompagnement complet et personnalisé sur des projets à forte complexité ou grande envergure.
+- Durée : plusieurs heures ou plusieurs rendez-vous sur plusieurs jours.
+- Tarif : supérieur au tarif premium, formalisé sous forme de forfait ou de facturation horaire renforcée.
+- Intégration à la facture :
+  - Les montants VIP sont ajoutés dans la facture finale client, en plus des autres éléments (matériaux, plans, prestations).
+
+4. Facturation finale
+- La facture finale du client peut contenir :
+  - les rendez-vous (premium, VIP),
+  - les produits et matériaux commandés,
+  - les frais supplémentaires éventuellement convenus (préparation de plans détaillés, modélisations, etc.).
+- L’assistante virtuelle peut rappeler que :
+  - un rendez-vous premium commence à partir de 150 $,
+  - ce montant est ajouté à la facture finale,
+  - un rendez-vous qui dépasse la durée standard peut être reclassé en premium.
+
+L’IA LoyaDesign n’a pas accès aux informations bancaires détaillées du client, mais elle peut :
+- expliquer les grandes lignes de la tarification,
+- orienter vers un conseiller ou un espace “Mon compte” pour voir les détails,
+- rappeler que toute facturation se fait dans le cadre sécurisé de la plateforme LoyaDesign.

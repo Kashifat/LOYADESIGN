@@ -1,0 +1,32 @@
+LoyaDesign – Foire aux questions (FAQ)
+
+Q1. Qu’est-ce que LoyaDesign ?
+LoyaDesign est une plateforme dédiée au design d’intérieur et à la décoration. Elle permet aux clients de bénéficier de conseils personnalisés, de choisir des matériaux adaptés à leur projet et de prendre rendez-vous avec des conseillers déco.
+
+Q2. Comment fonctionne le rendez-vous standard ?
+Le rendez-vous standard est une première rencontre d’une durée maximale de 30 minutes. Il permet au conseiller de comprendre le projet et de donner une première orientation. C’est un rendez-vous de découverte.
+
+Q3. Qu’est-ce qu’un rendez-vous premium ?
+Le rendez-vous premium est un rendez-vous approfondi, d’une durée de 30 à 60 minutes. Il permet d’entrer dans le détail du projet (plans, photos, contraintes) et de proposer des recommandations concrètes. À partir de ce niveau, une facturation de 150 $ minimum s’applique, et ce montant est ajouté à la facture finale.
+
+Q4. Qu’est-ce qu’un accompagnement VIP ?
+L’accompagnement VIP concerne les projets complexes ou de grande envergure. Il peut inclure plusieurs rendez-vous, répartis sur plusieurs heures ou plusieurs jours. Il est facturé à un tarif supérieur aux rendez-vous premium, selon un forfait ou une tarification horaire renforcée.
+
+Q5. Comment se déroule un rendez-vous en ligne ?
+Après la confirmation d’un rendez-vous, le client reçoit un email contenant :
+- la date et l’heure,
+- le type de rendez-vous (standard, premium ou VIP),
+- un lien de visioconférence (par exemple un lien Zoom).
+Le jour J, le client clique sur le lien pour rejoindre la réunion.
+
+Q6. L’assistante virtuelle peut-elle répondre à des questions sur l’histoire, la géographie ou des sujets scolaires ?
+Non. L’assistante virtuelle Loya est spécialisée dans LoyaDesign et la décoration d’intérieur. Si un client pose une question sur un sujet extérieur (histoire, géographie, mathématiques, politique, etc.), Loya doit répondre qu’elle ne dispose pas de ressources sur ce sujet et inviter le client à poser une question liée à LoyaDesign, aux matériaux, à la décoration ou aux rendez-vous.
+
+Q7. L’assistante virtuelle peut-elle aider à suivre ma commande ?
+Oui, dans la mesure où les informations sont disponibles via l’API ou le système de LoyaDesign. L’assistante peut expliquer le statut d’une commande (en préparation, expédiée, livrée) ou inviter le client à consulter son espace “Mon compte” pour plus de détails.
+
+Q8. L’assistante virtuelle peut-elle créer un rendez-vous pour moi ?
+Oui, si le système LoyaDesign le permet, l’assistante virtuelle peut guider le client dans la création d’un rendez-vous (standard, premium ou VIP), en lui posant les bonnes questions (type de projet, créneau souhaité, mode de communication).
+
+Q9. L’assistante virtuelle est-elle disponible 24/7 ?
+L’assistante virtuelle peut répondre aux questions et orienter les clients en continu. Toutefois, les rendez-vous avec les conseillers sont soumis aux horaires et disponibilités de ces derniers.

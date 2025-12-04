@@ -1,0 +1,62 @@
+# ============================
+#   ROUTES API RENDEZ-VOUS
+# ============================
+
+BASE_URL =  http://0.0.0.0:5004   # adapte selon ton port FastAPI
+
+# =====================================================
+# ROUTES CONSEILLERS (LECTURE SEULE)
+# =====================================================
+
+GET /conseillers/rdv/all
+→ Liste tous les conseillers disponibles
+
+GET /conseillers/recherche/{id_conseiller}
+Exemple : GET /conseillers/recherche/3
+→ Obtenir les infos d’un conseiller par son ID
+
+
+# =====================================================
+# ROUTES CRENEAUX
+# =====================================================
+
+GET /creneaux/all
+→ Liste tous les créneaux disponibles
+
+
+# =====================================================
+# ROUTES RENDEZ-VOUS
+# =====================================================
+
+POST /rendez_vous/ajouter
+Body (JSON) :
+{
+  "id_utilisateur": 1,
+  "date_rendez_vous": "2025-11-20",
+  "id_creneau": 2,
+  "commentaire_client": "Je souhaite discuter d'un prêt."
+}
+→ Crée automatiquement un rendez-vous avec un conseiller disponible
+
+GET /rendez_vous/all
+→ Liste tous les rendez-vous existants
+
+GET /rendez_vous/utilisateur/all/{id_utilisateur}
+Exemple : GET /rendez_vous/utilisateur/all/1
+→ Liste tous les rendez-vous d’un utilisateur
+
+GET /rendez_vous/conseiller/all/{id_conseiller}
+Exemple : GET /rendez_vous/conseiller/all/2
+→ Liste tous les rendez-vous d’un conseiller
+
+PATCH /rendez_vous/update/{id_rendez_vous}/statut
+Exemple : PATCH /rendez_vous/update/5/statut
+Body (JSON) :
+{
+  "statut": "confirmé"
+}
+→ Met à jour uniquement le statut du rendez-vous (confirmé, annulé, terminé, en_attente)
+
+DELETE /rendez_vous/supprimer/{id_rendez_vous}
+Exemple : DELETE /rendez_vous/supprimer/5
+→ Supprime un rendez-vous

@@ -1,0 +1,28 @@
+#clients
+GET     /utilisateurs/clients/
+GET     /utilisateurs/clients/recherche/<id>
+POST    /utilisateurs/clients/inscription
+POST    /utilisateurs/clients/connexion
+GET     /utilisateurs/clients/recherche?nom=
+GET     /utilisateurs/clients/recherche?email=
+PUT     /utilisateurs/clients/modifier/<id>
+DELETE  /utilisateurs/clients/supprimer/<id>
+
+
+#conseillers
+GET     /utilisateurs/clients/
+GET     /utilisateurs/clients/recherche/<id>
+POST    /utilisateurs/clients/inscription
+POST    /utilisateurs/clients/connexion
+GET     /utilisateurs/clients/recherche?nom=
+GET     /utilisateurs/clients/recherche?email=
+PUT     /utilisateurs/clients/modifier/<id>
+DELETE  /utilisateurs/clients/supprimer/<id>
+
+
+#admin
+GET     /utilisateurs/admins/
+POST    /utilisateurs/admins/ajouter
+POST    /utilisateurs/admins/connexion
+PUT     /utilisateurs/admins/modifier/<id>
+DELETE  /utilisateurs/admins/supprimer/<id>

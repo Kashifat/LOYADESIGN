@@ -1,0 +1,71 @@
+# ============================================================
+# BACKEND MICROSERVICES - DEPENDENCIES
+# Projet: LoyaDesign
+# Date: 18 novembre 2025
+# ============================================================
+
+# ============================================================
+# Framework Web - Flask (pour GATEWAY, AUTH, PAIEMENT)
+# ============================================================
+Flask==3.0.0
+Flask-CORS==4.0.0
+
+# ============================================================
+# Framework Web - FastAPI (pour CATALOGUE, COMMANDES, RDV)
+# ============================================================
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# ============================================================
+# Base de données
+# ============================================================
+mysql-connector-python==8.2.0  # Pour MySQL (AUTH, CATALOGUE, COMMANDES, PAIEMENT)
+psycopg2-binary==2.9.9         # Pour PostgreSQL (RDV)
+bcrypt==4.1.2                   # Pour hashage mots de passe (AUTH)
+
+# ============================================================
+# Utilitaires
+# ============================================================
+requests==2.31.0        # Pour communication inter-services (SERVICE_RDV)
+python-dotenv==1.0.0    # Pour variables d'environnement (optionnel)
+
+# ============================================================
+# Sécurité & Authentification
+# ============================================================
+werkzeug==3.0.1         # Pour hashing mots de passe, secure_filename
+python-multipart==0.0.6 # Pour upload de fichiers avec FastAPI
+
+# ============================================================
+# Paiement - PayPal SDK
+# ============================================================
+paypalrestsdk==1.13.1   # Pour intégration PayPal (SERVICE_PAIEMENT)
+
+# ============================================================
+# Tests (optionnel - recommandé)
+# ============================================================
+# pytest==7.4.3
+# pytest-asyncio==0.21.1
+# httpx==0.25.2          # Pour tester endpoints FastAPI
+
+# ============================================================
+# Production (optionnel)
+# ============================================================
+# gunicorn==21.2.0       # WSGI server pour Flask en production
+# python-json-logger==2.0.7  # Logs structurés
+
+# ============================================================
+# INSTALLATION
+# ============================================================
+# 
+# Installation de toutes les dépendances:
+#   pip install -r requirements.txt
+#
+# Installation pour développement uniquement:
+#   pip install -r requirements.txt
+#
+# Installation avec tests:
+#   Décommenter les lignes pytest ci-dessus puis:
+#   pip install -r requirements.txt
+#
+# ============================================================

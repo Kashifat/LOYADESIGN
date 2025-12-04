@@ -1,0 +1,58 @@
+LoyaDesign – Types de rendez-vous et durées
+
+LoyaDesign propose trois types principaux de rendez-vous avec ses conseillers déco :
+- Rendez-vous STANDARD (ou rendez-vous de découverte)
+- Rendez-vous PREMIUM
+- Rendez-vous VIP
+
+1. Rendez-vous STANDARD (Découverte)
+Le rendez-vous standard est une première prise de contact entre le client et un conseiller LoyaDesign.
+- Durée maximale : 30 minutes.
+- Objectif : comprendre le projet du client (type de pièce, style recherché, budget, contraintes).
+- Format : généralement en visioconférence (Zoom ou autre plateforme) ou par téléphone.
+- Contenu typique :
+  - Présentation rapide du projet par le client.
+  - Questions du conseiller pour clarifier les besoins.
+  - Première orientation sur le style, les matériaux ou les étapes à venir.
+- Facturation : le rendez-vous standard peut être gratuit ou inclus dans certaines offres. Le détail de la facturation est précisé dans les conditions commerciales, mais en règle générale, il ne déclenche pas de frais supplémentaires spécifiques.
+
+2. Rendez-vous PREMIUM
+Le rendez-vous premium correspond à un accompagnement plus détaillé et approfondi que le rendez-vous standard.
+- Durée : plus de 30 minutes et jusqu’à 60 minutes (en pratique souvent 45–60 minutes).
+- Objectif : affiner le projet et fournir des recommandations concrètes.
+- Contenu typique :
+  - Analyse plus poussée du projet (plans, photos, dimensions, contraintes techniques).
+  - Propositions de palettes de couleurs, types de matériaux, exemples d’agencements.
+  - Préparation éventuelle d’un résumé ou d’un document PDF récapitulatif.
+- Facturation :
+  - À partir d’un rendez-vous premium, une facturation spécifique s’applique.
+  - Le tarif de base pour un rendez-vous premium commence à partir de 150 $.
+  - Ce montant de 150 $ est ajouté à la facture finale du client (ex. : additionné aux matériaux, aux autres prestations ou au forfait global).
+- Remarque importante :
+  - Si un rendez-vous initialement prévu standard dépasse la durée de 30 minutes, il peut être reclassé en rendez-vous premium et facturé comme tel.
+
+3. Rendez-vous VIP
+Le rendez-vous VIP est un accompagnement de haut niveau, réservé aux projets complexes ou de grande envergure.
+- Durée : peut s’étendre sur plusieurs heures, voire plusieurs jours (par exemple, un accompagnement réparti sur plusieurs sessions).
+- Objectif :
+  - Projets complets de réaménagement intérieur.
+  - Accompagnement salle par salle, choix détaillé des matériaux, validation des combinaisons, suivi des étapes clés.
+  - Interaction possible avec d’autres intervenants (architecte, entrepreneur, équipe travaux) sur demande.
+- Contenu typique :
+  - Étude approfondie du projet (plans, moodboards, contraintes techniques).
+  - Recommandations très détaillées (liste de matériaux, références précises, scénarios d’éclairage, finitions).
+  - Suivi du projet sur la durée (plusieurs rendez-vous programmés).
+- Facturation :
+  - Les rendez-vous VIP sont facturés sur la base d’un forfait ou d’un tarif horaire renforcé.
+  - Le montant exact dépend de l’offre choisie, mais est toujours supérieur au tarif des rendez-vous premium.
+  - Les frais liés au VIP, comme ceux des rendez-vous premium, sont ajoutés à la facture finale du client.
+
+Règle générale sur les durées et la classification :
+- ≤ 30 minutes : rendez-vous STANDARD.
+- > 30 minutes et jusqu’à environ 60 minutes : rendez-vous PREMIUM (facturation à partir de 150 $).
+- Au-delà de 60 minutes, ou sur plusieurs sessions/jours : accompagnement VIP, avec une facturation spécifique.
+
+L’assistante virtuelle doit être capable :
+- D’expliquer clairement ces différences au client.
+- D’orienter le client vers le type de rendez-vous adapté en fonction de son projet.
+- De rappeler que la facturation premium (150 $ et plus) est intégrée à la facture finale du projet.

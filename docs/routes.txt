@@ -1,0 +1,35 @@
+SERVICE_PDF - Routes disponibles sur le port 5006
+=================================================
+
+1. POST /pdf/generer
+   - Génère un PDF à partir d'un formulaire de consultation
+   - Body: {
+       "id_rdv": int,
+       "formulaire": {
+           "styles_preferes": ["moderne", "minimaliste"],
+           "couleurs_preferees": ["blanc", "gris", "bleu"],
+           "budget_min": 5000,
+           "budget_max": 15000,
+           "pieces_concernees": ["salon", "cuisine"],
+           "description_projet": "Description détaillée du projet",
+           "inspirations": "Liens ou descriptions d'inspirations",
+           "contraintes": "Contraintes particulières (espace, budget, délais)",
+           "priorites": "Priorités du client"
+       }
+     }
+
+2. GET /pdf/document/<id_document>
+   - Récupère les informations d'un document PDF
+   - Retourne les métadonnées du document et l'URL de téléchargement
+
+3. GET /pdf/rdv/<id_rdv>
+   - Liste tous les PDFs associés à un rendez-vous
+   - Retourne un tableau de documents avec leurs URLs
+
+4. GET /pdf/pdfs/<filename>
+   - Télécharge/affiche un fichier PDF
+   - Retourne le fichier PDF en réponse
+
+5. GET /pdf/health
+   - Vérification de santé du service
+   - Retourne le status du service

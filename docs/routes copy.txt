@@ -1,0 +1,108 @@
+# ============================
+#   ROUTES API COMMANDES
+# ============================
+
+BASE_URL = http://127.0.0.1:8000   # adapte selon ton port FastAPI
+
+# =====================================================
+#                 ROUTES : PANIER
+# =====================================================
+
+POST /panier/ajouter
+Body (JSON) :
+{
+  "id_utilisateur": 1,
+  "id_produit": 2,
+  "quantite": 3
+}
+
+GET /panier/recherche/{id_utilisateur}
+Exemple : GET /panier/recherche/1
+
+DELETE /panier/supprimer/{id_panier}
+Exemple : DELETE /panier/supprimer/5
+
+DELETE /panier/vider/{id_utilisateur}
+Exemple : DELETE /panier/vider/1
+
+
+# =====================================================
+#          ROUTES : DETAILS PANIER
+# =====================================================
+
+POST /detail_panier/ajouter
+Body (JSON) :
+{
+  "id_panier": 5,
+  "id_produit": 2,
+  "quantite": 3,
+  "sous_total": 150.00
+}
+
+GET /detail_panier/recherche/{id_panier}
+Exemple : GET /detail_panier/recherche/5
+
+PUT /detail_panier/modifier/{id_detail_panier}
+Exemple : PUT /detail_panier/modifier/10
+Body (JSON) :
+{
+  "quantite": 5,
+  "sous_total": 250.00
+}
+
+DELETE /detail_panier/supprimer/{id_detail_panier}
+Exemple : DELETE /detail_panier/supprimer/10
+
+
+# =====================================================
+#                 ROUTES : COMMANDES
+# =====================================================
+
+POST /commandes/ajouter
+Body (JSON) :
+{
+  "id_utilisateur": 1,
+  "total": 500.00,
+  "statut": "en_attente"
+}
+
+GET /commandes/all/{id_utilisateur}
+Exemple : GET /commandes/all/1
+
+PATCH /commandes/modifier/{id_commande}/statut
+Exemple : PATCH /commandes/modifier/7/statut
+Body (JSON) :
+{
+  "statut": "validée"
+}
+
+DELETE /commandes/supprimer/{id_commande}
+Exemple : DELETE /commandes/supprimer/7
+
+
+# =====================================================
+#          ROUTES : DETAILS COMMANDES
+# =====================================================
+
+POST /details_commandes/ajouter
+Body (JSON) :
+{
+  "id_commande": 7,
+  "id_produit": 2,
+  "quantite": 3,
+  "sous_total": 150.00
+}
+
+GET /details_commandes/all/{id_commande}
+Exemple : GET /details_commandes/all/7
+
+PUT /details_commandes/modifier/{id_detail_commande}
+Exemple : PUT /details_commandes/modifier/12
+Body (JSON) :
+{
+  "quantite": 4,
+  "sous_total": 200.00
+}
+
+DELETE /details_commandes/supprimer/{id_detail_commande}
+Exemple : DELETE /details_commandes/supprimer/12

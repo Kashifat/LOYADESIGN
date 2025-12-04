@@ -1,0 +1,5 @@
+# Ignorer tous les fichiers PDF générés
+*.pdf
+
+# Mais garder le dossier
+!.gitkeep
